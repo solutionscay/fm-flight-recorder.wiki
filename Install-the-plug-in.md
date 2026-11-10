@@ -1,4 +1,5 @@
-These steps install the FlightRecorder plug-in on a new Mac.
+These steps install the FM Flight Recorder plug-in on a new Mac.
+In FileMaker Pro, the name of the plug-in is **FlightRecorder**.
 To try the plug-in after the install, see [[Try it in FileMaker]].
 
 ## What you need

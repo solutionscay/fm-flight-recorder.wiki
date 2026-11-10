@@ -1,10 +1,10 @@
-![FM-Flight-Recorder: records each FileMaker Pro freeze, by client, and splits it into server wait and client time](https://raw.githubusercontent.com/solutionscay/fm-flight-recorder/main/docs/images/banner.png)
+![FM Flight Recorder: records each FileMaker Pro freeze, by client, and splits it into server wait and client time](https://raw.githubusercontent.com/solutionscay/fm-flight-recorder/main/docs/images/banner.png)
 
 > **Warning:** This is a prototype. It is not ready for production. Data formats and options can change.
 
-# FM-Flight-Recorder
+# FM Flight Recorder
 
-FlightRecorder is a plug-in for FileMaker Pro on macOS.
+FM Flight Recorder is a plug-in for FileMaker Pro on macOS.
 It records each freeze of the FileMaker Pro client that is 250 ms or longer.
 
 For each freeze, the plug-in records:
